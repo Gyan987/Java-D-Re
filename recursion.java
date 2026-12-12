@@ -1,19 +1,16 @@
 public class recursion {
 
-    static void fun(int n) {
+    static int fun(int n) {
 
         if (n == 0) {
-            return;
+            return 0;
         }
+        else {
+            return n+fun(n-1);
 
-        System.out.print(n + " ");
-
-        fun(n - 1);
-
-        System.out.print(n + " ");
+        }
     }
-
     public static void main(String[] args) {
-        fun(3);
+        System.out.println(fun(3));
     }
 }
