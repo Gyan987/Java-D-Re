@@ -6,11 +6,15 @@ public class recursion {
             return 0;
         }
         else {
-            return n+fun(n-1);
+            System.out.println(n);
+            return fun(n - 1);
+            
 
         }
     }
     public static void main(String[] args) {
-        System.out.println(fun(3));
+        
+        fun(5);
+
     }
 }
