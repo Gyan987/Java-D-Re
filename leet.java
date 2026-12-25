@@ -18,8 +18,8 @@ public class leet {
     public boolean abc(int []nums){
         Arrays.sort(nums);
         int n=nums.length;
-        for(int i=0;i<n-1;i++){
-            if(nums[i]==nums[i+1]){
+        for(int num:nums){
+            if(num==nums[n-1-num]){
                 return true;
             }
         }
